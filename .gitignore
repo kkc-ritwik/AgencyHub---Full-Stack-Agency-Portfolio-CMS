@@ -1,0 +1,43 @@
+# Java/Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Node/Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+npm-debug.log*
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Environment
+.env
+.env.local
+*.env
+
+# Database
+*.db
+data/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Java upgrade session files
+.github/modernize/
